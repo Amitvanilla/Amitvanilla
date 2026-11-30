@@ -19,7 +19,6 @@
 
 - 🤖 Developer at an AI startup — I ship AI-powered products end to end
 - 🧠 Building **Day Note**, an AI **meeting note taker**, and the core web frontend
-- 🛠️ On the side: **Aside**, an AI screen assistant for macOS, and **Koach**, an AI fitness coach
 - ⚙️ Automating my own workflow — an agent that triages my tickets and opens PRs for quick fixes
 
 ### 🧰 Tech stack
