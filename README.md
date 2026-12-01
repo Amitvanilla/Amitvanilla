@@ -30,11 +30,24 @@
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white"/>
+</p>
+
+### 🤖 AI / LLM
+
+<p>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenRouter-6366F1?style=flat-square&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AI_Agents-111827?style=flat-square&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MCP_Servers-111827?style=flat-square&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tool_Calling-0EA5E9?style=flat-square&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Streaming_(SSE)-8B5CF6?style=flat-square&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Prompt_Engineering-EC4899?style=flat-square&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Speech--to--Text-097969?style=flat-square&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Deepgram-13EF93?style=flat-square&logo=deepgram&logoColor=black"/>
 </p>
 
 ### 🔭 What I work on
@@ -57,6 +70,24 @@
 
 📸 Follow the rides and runs on [Instagram](https://www.instagram.com/ride.run.repeet/) and [YouTube](https://www.youtube.com/@ride.run.repeet).
 
+
+### 📊 GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Amitvanilla&hide_border=true&theme=dark&background=00000000&ring=6366F1&fire=EC4899&currStreakLabel=6366F1">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Amitvanilla&hide_border=true&theme=default&background=00000000&ring=6366F1&fire=EC4899&currStreakLabel=6366F1">
+    <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Amitvanilla&hide_border=true&theme=default&background=00000000&ring=6366F1&fire=EC4899&currStreakLabel=6366F1">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amitvanilla/Amitvanilla/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Amitvanilla/Amitvanilla/output/github-contribution-grid-snake.svg">
+    <img alt="Contribution grid snake" src="https://raw.githubusercontent.com/Amitvanilla/Amitvanilla/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,100:6366F1&height=100&section=footer"/>
